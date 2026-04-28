@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-04-27T10:19:11.361Z" lasteditedby="noorhbo" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>ATC 序列和恢复</title>
+  <body>
+    <header>
+      <para styleclass="Heading3">ATC 序列和恢复</para>
+    </header>
+    <para styleclass="Normal"><text style="font-weight:bold;">自动工具快换装置（ATC）</text></para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal">Slim5n 配备了无臂式 ATC 和鼓式刀库。ATC 采用主轴直接取放刀概念。从机床前视图看，ATC 位于机床中心（X 轴中间位置）。刀库由带有减速循环驱动变速箱的伺服电机驱动。(参照<link displaytype="text" defaultstyle="false" type="topiclink" href="" anchor="Fig2.6" target="_blank" style="color:#0000ff;">图 2.6）</link></para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal" style="text-align:center; margin-bottom:14px;"><image src="ATC General View.png" scale="14.00%" width="409" height="339" styleclass="Image Caption" figurelistinclude="0"></image></para>
+    <para styleclass="Normal" style="text-align:center;"><anchor id="Fig2.6" style="font-size:11pt;"></anchor><text style="font-size:11pt;">图 &lt;%HMFIGURECOUNTER3=2%&gt;.&lt;%HMFIGURECOUNTER%&gt; &#160; ATC 总则视图</text></para>
+    <para styleclass="Normal" style="text-align:center;"></para>
+    <para styleclass="Normal" style="text-align:center;"><table rowcount="2" colcount="4" style="width:auto; cell-padding:0px; cell-spacing:0px; page-break-inside:auto; border-width:0px; border-spacing:0px; border-collapse:collapse; cell-border-width:1px; border-color:#000000; border-style:solid; background-color:none; head-row-background-color:none; alt-row-background-color:none;">
+      <tr style="vertical-align:middle">
+        <td style="width:53px; height:21px; background-color:#dddddd;">
+          <para styleclass="" style="text-align:center; text-indent:0px; margin-top:0px; margin-right:0px; margin-bottom:0px; margin-left:0px; line-height:1.00; background-color:transparent; white-space:normal; page-break-inside:auto; page-break-after:auto; border:none; tabstops:none;"><text styleclass="" style="font-family:SimSun; font-size:10pt; color:#000000;">编号</text></para>
+        </td>
+        <td style="width:189px; height:21px; background-color:#dddddd;">
+          <para styleclass="" style="text-align:center; text-indent:0px; margin-top:0px; margin-right:0px; margin-bottom:0px; margin-left:0px; line-height:1.00; background-color:transparent; white-space:normal; page-break-inside:auto; page-break-after:auto; border:none; tabstops:none;"><text styleclass="" style="font-family:SimSun; font-size:10pt; color:#000000;">名称</text></para>
+        </td>
+        <td style="width:53px; height:21px; background-color:#dddddd;">
+          <para styleclass="" style="text-align:center; text-indent:0px; margin-top:0px; margin-right:0px; margin-bottom:0px; margin-left:0px; line-height:1.00; background-color:transparent; white-space:normal; page-break-inside:auto; page-break-after:auto; border:none; tabstops:none;"><text styleclass="" style="font-family:SimSun; font-size:10pt; color:#000000;">编号</text></para>
+        </td>
+        <td style="width:189px; height:21px; background-color:#dddddd;">
+          <para styleclass="" style="text-align:center; text-indent:0px; margin-top:0px; margin-right:0px; margin-bottom:0px; margin-left:0px; line-height:1.00; background-color:transparent; white-space:normal; page-break-inside:auto; page-break-after:auto; border:none; tabstops:none;"><text styleclass="" style="font-family:SimSun; font-size:10pt; color:#000000;">名称</text></para>
+        </td>
+      </tr>
+      <tr style="vertical-align:top">
+        <td style="vertical-align:middle; width:53px; height:22px;">
+          <para styleclass="" style="text-align:center; text-indent:-1px; margin-top:0px; margin-right:0px; margin-bottom:0px; margin-left:1px; line-height:1.00; background-color:transparent; white-space:normal; page-break-inside:auto; page-break-after:auto; border:none; tabstops:none;"><text styleclass="" style="font-family:Arial; font-size:10pt; color:#000000; letter-scaling:99%;">1</text></para>
+        </td>
+        <td style="vertical-align:middle; width:189px; height:22px;">
+          <para styleclass="" style="text-align:left; text-indent:0px; margin-top:0px; margin-right:0px; margin-bottom:0px; margin-left:4px; line-height:1.00; background-color:transparent; white-space:normal; page-break-inside:auto; page-break-after:auto; border:none; tabstops:none;"><text styleclass="" style="font-family:Arial; font-size:10pt; color:#000000;">刀库</text></para>
+        </td>
+        <td style="vertical-align:middle; width:53px; height:22px;">
+          <para styleclass="" style="text-align:center; text-indent:0px; margin-top:0px; margin-right:0px; margin-bottom:0px; margin-left:0px; line-height:1.00; background-color:transparent; white-space:normal; page-break-inside:auto; page-break-after:auto; border:none; tabstops:none;"><text styleclass="" style="font-family:Arial; font-size:10pt; color:#000000;">2</text></para>
+        </td>
+        <td style="vertical-align:middle; width:189px; height:22px;">
+          <para styleclass="" style="text-align:left; text-indent:0px; margin-top:0px; margin-right:0px; margin-bottom:0px; margin-left:4px; line-height:1.00; background-color:transparent; white-space:normal; page-break-inside:auto; page-break-after:auto; border:none; tabstops:none;"><text styleclass="" style="font-family:Arial; font-size:10pt; color:#000000;">工具</text></para>
+        </td>
+      </tr>
+    </table></para>
+    <para styleclass="Normal" style="text-align:center;"></para>
+    <para styleclass="Normal"><text style="font-weight:bold;">ATC 操作</text></para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal">通过发出 T 代码 M06 命令，可在自动模式和 MDI 模式下操作 ATC。</para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal">通过 T 代码 M06 命令，主轴中的刀具被放置到相应的具夹中，并从 PTN 存储具夹中选取新刀具，即 PTN（程序刀具编号）。</para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal">在自动操作中，如果在换刀完成前中断 ATC，机床将进入报警状态<text styleclass="" style="font-family:Arial; font-size:11pt; color:#000000;">。在此状态下，机床轴也无法移动。</text></para>
+    <para styleclass="Normal" style="page-break-before:always;"><text style="font-weight:bold;">ATC 待机</text></para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal">在主轴中的刀具和刀库中的所选刀具之间执行换刀时，ATC 必须处于待机状态。ATC 必须满足以下条件才能处于待机状态：</para>
+    <para styleclass="Normal"></para>
+    <list id="0" type="ul" listtype="bullet" formatstring="&#183;" format-charset="SYMBOL_CHARSET" levelreset="true" legalstyle="false" startfrom="1" styleclass="Normal" style="line-height:1.50; font-family:Symbol; font-size:11pt; color:#000000;">
+      <li styleclass="Normal" style="line-height:1.50;">ATC 门必须处于关闭位置。</li>
+      <li styleclass="Normal" style="line-height:1.50;">Y 轴应在 0 和 -400 之间。</li>
+    </list>
+    <para styleclass="Normal"></para>
+    <list id="1" type="ol" listtype="upper-alpha" formatstring="&#37;&#48;&#58;&#115;&#46;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="1" styleclass="Normal" style="margin-bottom:5px; font-family:Arial; font-size:11pt; font-weight:bold; color:#000000;">
+      <li styleclass="Normal" style="margin-bottom:5px;"><text style="font-weight:bold;">ATC 序列</text></li>
+    </list>
+    <para styleclass="Normal" style="text-align:center; margin-bottom:10px;"><image src="ATC Sequence.jpg" scale="29.00%" width="307" height="576" styleclass="Image Caption" figurelistinclude="0"></image></para>
+    <para styleclass="Normal" style="text-align:center;"><anchor id="Fig2.7" style="font-size:11pt;"></anchor><text style="font-size:11pt;">图 &lt;%HMFIGURECOUNTER3=2%&gt;.&lt;%HMFIGURECOUNTER%&gt; &#160; ATC 序列</text></para>
+    <para styleclass="Normal" style="page-break-before:always;"><text style="font-size:12pt; font-weight:bold;">ATC 顺序（流程图）</text></para>
+    <para styleclass="Normal"><text style="font-size:12pt; font-weight:bold;">从刀库向主轴传送刀具</text></para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal" style="text-align:center;"><image src="ATC Sequence (Flow Chart).jpg" scale="30.00%" width="560" height="769" styleclass="Image Caption" figurelistinclude="0"></image></para>
+    <para styleclass="Normal" style="margin-bottom:10px; page-break-before:always;">ATC 进入待机状态后可自动操作。操作顺序如下。(参照<link displaytype="text" defaultstyle="false" type="topiclink" href="" anchor="Fig2.7" target="_blank" style="color:#0000ff;">图 2.7）</link></para>
+    <para styleclass="Normal" style="margin-bottom:10px;">考虑在 1 号具夹（主轴具夹）和 2 号具夹（新刀具具夹）之间换刀。 </para>
+    <list id="2" type="ol" listtype="decimal" formatstring="&#37;&#48;&#58;&#115;&#41;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="1" styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px; font-family:Arial; font-size:11pt; color:#000000;">
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">主轴移至 Z -150（主轴定向；冷却液功能停止。）</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">带刀具的主轴移至 X -250，Y 0，ATC 分度至主轴具夹。 </li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">带刀具的主轴移至 Y 215。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">刀具从主轴上松开。 </li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">Z 轴向上移动 50 毫米。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">ATC 转到新刀具夹具。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">Z 轴向下移动 50 毫米。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">新刀具夹紧在主轴上。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">Y 移动到主页位置（Y 0）。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:19px; margin-left:24px;">ATC 门关闭。</li>
+    </list>
+    <list id="3" type="ol" listtype="upper-alpha" formatstring="&#37;&#48;&#58;&#115;&#46;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="2" styleclass="Normal" style="margin-bottom:10px; font-family:Arial; font-size:11pt; font-weight:bold; color:#000000;">
+      <li styleclass="Normal" style="margin-bottom:10px;"><text style="font-weight:bold;">MDI 模式下的自动换刀 </text></li>
+    </list>
+    <para styleclass="Normal" style="margin-bottom:10px;">操作步骤</para>
+    <list id="4" type="ol" listtype="decimal" formatstring="&#37;&#48;&#58;&#115;&#41;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="1" styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px; font-family:Arial; font-size:11pt; color:#000000;">
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">启动 MDI 模式。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">确认 ATC 处于待机位置（即 ATC 快门关闭，主轴处于 Y-400 至 Y0.0 位置之间）。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">输入所需的刀具编号 (Txx)，然后按循环启动。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">输入 M06，然后按循环启动。读取程序后，ATC 开始<link displaytype="text" defaultstyle="false" type="topiclink" href="" anchor="Fig2.7" target="_blank" style="color:#0000ff;">按图 2.7</link> 所示的顺序运行。</li>
+    </list>
+    <para styleclass="Normal" style="margin-bottom:19px;">至此，通过 MDI 模式完成 ATC 操作。</para>
+    <list id="5" type="ol" listtype="upper-alpha" formatstring="&#37;&#48;&#58;&#115;&#46;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="3" styleclass="Normal" style="margin-bottom:10px; font-family:Arial; font-size:11pt; font-weight:bold; color:#000000;">
+      <li styleclass="Normal" style="margin-bottom:10px;"><text style="font-weight:bold;">ATC 刀库参照程序</text></li>
+    </list>
+    <para styleclass="Normal" style="margin-bottom:10px;">如果 ATC 刀库位置受到干扰或出现以下警报之一，请按照以下 ATC 刀库参照程序进行操作：</para>
+    <list id="6" type="ul" listtype="bullet" formatstring="&#183;" format-charset="SYMBOL_CHARSET" levelreset="true" legalstyle="false" startfrom="1" styleclass="Normal" style="margin-bottom:10px; font-family:Symbol; font-size:11pt; color:#000000;">
+      <li styleclass="Normal" style="margin-bottom:10px;">警报 300（APC 警报：&quot;ATC &quot;轴原点返回） </li>
+      <li styleclass="Normal" style="margin-bottom:10px;">警报 300 表示参照位置尚未确定。</li>
+    </list>
+    <list id="7" type="ol" listtype="decimal" formatstring="&#37;&#48;&#58;&#115;&#41;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="1" styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px; font-family:Arial; font-size:11pt; color:#000000;">
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">旋转料盒 1 圈以上。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">按<text style="font-weight:bold;">[CSTM/GRAPH]</text>MDI 按钮<text styleclass="" style="font-family:Symbol; font-size:11pt; color:#000000;">®</text>&#32;<text style="font-weight:bold;">[MAINT]</text>&#32;<text styleclass="" style="font-family:Symbol; font-size:11pt; color:#000000;">®</text>&#32;<text style="font-weight:bold;">[ATC]</text>&#32;<text styleclass="" style="font-family:Symbol; font-size:11pt; color:#000000;">®</text>&#32;<text style="font-weight:bold;">[MAINTENANCE MODE ON]</text>&#32;<text styleclass="" style="font-family:Symbol; font-size:11pt; color:#000000;">®</text>选择进纸模式为 JOG 或 INCH<text styleclass="" style="font-family:Symbol; font-size:11pt; color:#000000;">®</text>按<text style="font-weight:bold;">[+]</text>/<text style="font-weight:bold;">[-]</text>按钮。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">旋转弹夹并将其停在弹夹位置 0.0。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">确认 ATC 刀库与 X 轴平行。(参照<link displaytype="text" defaultstyle="false" type="topiclink" href="Establishing-Tool-Change-Posit" target="_blank" style="color:#0000ff;">2.8.1 确定刀具更换位置（X 轴和 Y 轴）</link><link displaytype="text" defaultstyle="false" type="topiclink" href="Establishing-Tool-Change-Posit" target="_blank">）。</link></li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-left:24px;">刀库对齐后，该位置将成为 ATC 磁轴 0。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-left:24px; page-break-before:always;">建立参照点：</li>
+    </list>
+    <para styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:48px;">设置 NC 参数 N1815#4（ATC）[APZ（ATC）] = 1</para>
+    <list id="8" type="ol" listtype="decimal" formatstring="&#37;&#48;&#58;&#115;&#41;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="7" styleclass="Normal" style="margin-bottom:10px; font-family:Arial; font-size:11pt; color:#000000;">
+      <li styleclass="Normal" style="margin-bottom:10px;">NC 将请求电源开/关。</li>
+      <li styleclass="Normal" style="margin-bottom:19px;">参照过程完成。</li>
+    </list>
+    <list id="9" type="ol" listtype="upper-alpha" formatstring="&#37;&#48;&#58;&#115;&#46;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="4" styleclass="Normal" style="margin-bottom:10px; font-family:Arial; font-size:11pt; font-weight:bold; color:#000000;">
+      <li styleclass="Normal" style="margin-bottom:10px;"><text style="font-weight:bold;">其他重要检查</text></li>
+    </list>
+    <list id="10" type="ul" listtype="bullet" formatstring="&#183;" format-charset="SYMBOL_CHARSET" levelreset="true" legalstyle="false" startfrom="1" styleclass="Normal" style="margin-bottom:10px; font-family:Symbol; font-size:11pt; color:#000000;">
+      <li styleclass="Normal" style="margin-bottom:10px;">插入新刀具前，用干净的布清洁刀柄，以保持主轴的精度。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">对于 HSK 刀架，确保驱动按键槽的方向和位置正确。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">确保装入的刀具在规定的长度、直径和重量限制范围内。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">定期清洁刀库。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">清除刀库周围粘附的任何碎屑。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">检查夹持器按键是否有任何损坏。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">检查叼牙销上的 ATC 叼牙是否正确旋转。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">检查 2 号弹簧的位置是否正确，能否在工作行程内压缩和缩回。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">检查工具。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">检查主轴驱动按键。</li>
+      <li styleclass="Normal" style="margin-bottom:10px;">检查主轴方向位置。</li>
+      <li styleclass="Normal">确保刀具锥面没有损坏。</li>
+    </list>
+    <para styleclass="Normal" style="page-break-before:always;"></para>
+  </body>
+</topic>

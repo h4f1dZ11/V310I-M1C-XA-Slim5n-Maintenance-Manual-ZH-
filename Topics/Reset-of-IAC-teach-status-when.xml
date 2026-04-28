@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-04-10T15:26:03.634+08:00" lasteditedby="noorhbo" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>扭矩检测异常警报发生时 IAC 教状态的复位</title>
+  <body>
+    <header>
+      <para styleclass="Heading4">扭矩检测异常警报发生时 IAC 教状态的复位</para>
+    </header>
+    <para styleclass="Normal">如果在托盘旋转过程中出现异常扭矩检测警报，IAC 的示教状态将被复位。</para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal"><text style="font-weight:bold;">扭矩异常检测报警时的步骤</text></para>
+    <para styleclass="Normal"></para>
+    <para styleclass="Normal" style="margin-bottom:8px;">1) 更换托盘，出现异常扭矩检测警报。</para>
+    <para styleclass="Normal" style="margin-bottom:8px;">2) 自动复位托盘 IAC 的示教状态。</para>
+    <para styleclass="Normal" style="margin-bottom:8px;">3) 在维护屏幕中将托盘恢复到待机（主页）位置。</para>
+    <para styleclass="Normal" style="margin-bottom:8px;">4) 在 MDI 或 MEM 模式下通过命令 M60 执行托盘更换。</para>
+    <para styleclass="Normal" style="margin-bottom:8px;">5) 托盘 IAC 显示完成。(参照<link displaytype="text" defaultstyle="false" type="topiclink" href="Procedure-for-IAC-Teaching" style="color:#0000ff;">3.8.3 IAC示教步骤</link>）。</para>
+  </body>
+</topic>

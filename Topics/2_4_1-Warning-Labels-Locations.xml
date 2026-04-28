@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" lasteditedby="noorhbo" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>2.4.1 Warning Labels Locations on Standard Machine</title>
+  <body>
+    <header>
+      <para styleclass="Heading4">标准机床上的警告标签位置</para>
+    </header>
+    <para styleclass="Normal" style="text-align:center; margin-top:30px;"><image src="Warning Labels Locations on STD Machine_CX23.jpg" scale="27.15%" width="576" height="750" styleclass="Image Caption"></image></para>
+    <para styleclass="Normal" style="text-align:center; page-break-before:always;"></para>
+    <para styleclass="Normal" style="text-align:center;"></para>
+    <para styleclass="Normal" style="text-align:center;"></para>
+    <para styleclass="Normal" style="text-align:center;"></para>
+    <para styleclass="Normal" style="text-align:center;"></para>
+    <para styleclass="Normal" style="text-align:center;"><image src="Warning Labels Locations on STD Machine_1_CX23.jpg" scale="26.00%" width="544" height="362" styleclass="Image Caption"></image></para>
+    <para styleclass="Normal" style="text-align:center; page-break-before:always;"></para>
+  </body>
+</topic>

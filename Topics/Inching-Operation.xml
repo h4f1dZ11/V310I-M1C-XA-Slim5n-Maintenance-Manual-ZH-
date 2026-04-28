@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-04-10T09:24:14.751Z" lasteditedby="noorhbo" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>寸进操作</title>
+  <body>
+    <header>
+      <para styleclass="Heading4">寸进操作</para>
+    </header>
+    <para styleclass="Normal" style="line-height:1.50;">通过该操作可以对刀库轴进行切削。</para>
+    <para styleclass="Normal" style="line-height:1.50;"><text style="font-weight:bold;">操作步骤</text></para>
+    <list id="0" type="ol" listtype="decimal" formatstring="&#37;&#48;&#58;&#115;&#41;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="1" styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px; font-family:Arial; font-size:11pt; color:#000000;">
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">打开维护模式。</li>
+    </list>
+    <list id="1" type="ol" listtype="decimal" formatstring="&#37;&#48;&#58;&#115;&#41;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="2" styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px; font-family:Arial; font-size:11pt; color:#000000;">
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">按下<text style="font-weight:bold;">[</text><text styleclass="" style="font-family:Symbol; font-size:11pt; font-weight:bold; color:#000000;">¬</text><text style="font-weight:bold;">]</text>或<text style="font-weight:bold;">[</text><text styleclass="" style="font-family:Symbol; font-size:11pt; font-weight:bold; color:#000000;">®</text><text style="font-weight:bold;">]</text>光标键，选择 FEED MODE：INCH。所选模式将以黄色高亮显示。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">按<text style="font-weight:bold;">[</text><text styleclass="" style="font-family:Symbol; font-size:11pt; font-weight:bold; color:#000000;">¬</text><text style="font-weight:bold;">]</text>或<text style="font-weight:bold;">[</text><text styleclass="" style="font-family:Symbol; font-size:11pt; font-weight:bold; color:#000000;">®</text><text style="font-weight:bold;">]</text>光标键选择 FEED OVERRIDE（进纸超控），在此模式下，弹匣需要旋转 100%/50%/25%/0%。所选模式将以黄色高亮显示。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">在 INCHING DATA（英寸数据）字段中输入英寸数据量。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-bottom:10px; margin-left:24px;">要移动刀库轴，按操作面板上的<text style="font-weight:bold;">[+]</text>按钮顺时针移动，或按<text style="font-weight:bold;">[-]</text>按钮逆时针移动。</li>
+      <li styleclass="Normal" style="text-indent:-24px; margin-left:24px;">可通过此屏幕上的 ATC 职位显示屏观察轴的实际移动情况。</li>
+    </list>
+    <para styleclass="Notes" style="text-indent:-24px; margin-top:10px; margin-bottom:10px; margin-left:24px;"><text style="font-size:10pt;">-注-</text></para>
+    <list id="2" type="ol" listtype="decimal" formatstring="&#37;&#48;&#58;&#115;" format-charset="DEFAULT_CHARSET" levelreset="true" legalstyle="false" startfrom="1" styleclass="Notes" style="text-indent:-24px; margin-bottom:5px; margin-left:24px; font-family:Arial; font-size:10pt; color:#000000;">
+      <li styleclass="Notes" style="text-indent:-24px; margin-bottom:5px; margin-left:24px;"><text style="font-size:10pt;">除非满足相应操作的所有条件，否则不会执行移动。显示联锁原因的维护错误信息将显示在该屏幕的输出行上。 (参照 </text><link displaytype="text" defaultstyle="false" type="topiclink" href="Moving-Magazine-Servo-Axis" anchor="Fig2.2" target="_blank" style="font-size:10pt; color:#0000ff;">图 2.2</link><text style="font-size:10pt;">)</text></li>
+      <li styleclass="Notes" style="text-indent:-24px; margin-left:24px;"><text style="font-size:10pt;">输入单位：1/1000° 或 1/1000 毫米。也支持小数点输入。例如：输入&quot;2.&quot;时，设定值为&quot;2.000&quot;。</text></li>
+    </list>
+  </body>
+</topic>
